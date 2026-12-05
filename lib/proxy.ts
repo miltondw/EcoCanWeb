@@ -9,16 +9,28 @@ function mismoValor(a: string, b: string): boolean {
   return x.length === y.length && timingSafeEqual(x, y);
 }
 
+export function validarClavePanel(req: NextRequest): NextResponse | null {
+  const clavePanel = process.env.ECOCAN_APP_PASSWORD;
+  if (!clavePanel) {
+    return NextResponse.json(
+      {error: "El acceso al panel no está configurado. Define ECOCAN_APP_PASSWORD en .env.local y reinicia la aplicación."},
+      {status: 500},
+    );
+  }
+  const claveUsuario = req.headers.get("X-EcoCan-Panel") ?? "";
+  if (!mismoValor(claveUsuario, clavePanel)) {
+    return NextResponse.json({error: "La contraseña no coincide. Comprueba la clave del panel e inténtalo de nuevo."}, {status: 401});
+  }
+  return null;
+}
+
 export async function dispositivo(
   req: NextRequest,
   ruta: "/status" | "/config" | "/dispensar" | "/prueba" | "/reiniciar",
   metodo: Method,
 ): Promise<NextResponse> {
-  const clavePanel = process.env.ECOCAN_APP_PASSWORD;
-  const claveUsuario = req.headers.get("X-EcoCan-Panel") ?? "";
-  if (!clavePanel || !mismoValor(claveUsuario, clavePanel)) {
-    return NextResponse.json({error: "Contraseña del panel incorrecta"}, {status: 401});
-  }
+  const errorAcceso = validarClavePanel(req);
+  if (errorAcceso) return errorAcceso;
 
   const url = process.env.ECOCAN_DEVICE_URL?.replace(/\/+$/, "");
   const dispositivoClave = process.env.ECOCAN_DEVICE_KEY;
