@@ -2,15 +2,30 @@
 
 ### Tecnología para conectar reciclaje y bienestar animal
 
-EcoCan es un prototipo de reciclaje asistido que relaciona la detección de objetos reciclables con la dispensación de alimento para animales. Este repositorio contiene el panel web local para supervisar el dispositivo, consultar sus lecturas y ejecutar acciones de control desde un navegador.
+EcoCan es un prototipo académico de automatización que relaciona la detección de objetos con la dispensación de alimento para animales. Su propósito es explorar una solución integral donde la interacción con residuos reciclables pueda apoyar acciones de bienestar animal y, al mismo tiempo, acercar a la comunidad a una práctica ambiental responsable.
 
-La propuesta combina electrónica embebida, sensores y una interfaz web para hacer visible la actividad del equipo y facilitar su operación. El panel registra las detecciones informadas por el dispositivo; **no identifica ni verifica el material**. Las lecturas de nivel son estimaciones y el estado del servo no confirma que el alimento haya salido físicamente.
+<table>
+  <tr>
+    <td width="52%">
+      <a href="docs/GALERIA.md">
+        <img src="docs/images/panel-resumen-demo.webp" alt="Captura representativa del panel EcoCan en modo demostración">
+      </a>
+    </td>
+    <td width="48%">
+      <strong>Impacto ambiental y social</strong><br>
+      EcoCan busca promover hábitos de reciclaje, conectar esa propuesta con la alimentación canina y comunicar su funcionamiento mediante una interfaz accesible.<br><br>
+      <strong>Tecnologías utilizadas</strong><br>
+      ESP32, sensores ultrasónicos e infrarrojo, servomotor, Next.js, React y TypeScript.<br><br>
+      <strong>Repositorios</strong><br>
+      <a href="https://github.com/miltondw/EcoCanWeb">EcoCanWeb</a> ·
+      <a href="https://github.com/miltondw/EcoCan_Esp32">EcoCan_Esp32</a>
+    </td>
+  </tr>
+</table>
 
-> **Estado del proyecto:** aplicación local para interactuar con un ESP32 compatible. No se presenta como un servicio desplegado en producción.
+> **Estado del proyecto:** aplicación local para interactuar con un ESP32 compatible. No se presenta como un servicio desplegado en producción. La interfaz web registra lecturas informadas por el dispositivo, pero no identifica ni verifica el material reciclable.
 
-**[Repositorio web](https://github.com/miltondw/EcoCanWeb) · [Firmware ESP32](https://github.com/miltondw/EcoCan_Esp32)**
-
-**Evidencias visuales:** [Capturas del panel (modo demostración)](docs/GALERIA.md) · [Montaje del prototipo ESP32](https://github.com/miltondw/EcoCan_Esp32/blob/main/docs/EVIDENCIAS.md)
+**Galerías:** [Capturas del panel](docs/GALERIA.md) · [Construcción del prototipo](https://github.com/miltondw/EcoCan_Esp32/blob/main/docs/EVIDENCIAS.md)
 
 ## Contenido
 
@@ -22,7 +37,7 @@ La propuesta combina electrónica embebida, sensores y una interfaz web para hac
 - [Configuración local y conexión](#configuración-local-y-conexión)
 - [API de la aplicación](#api-de-la-aplicación)
 - [Estado actual y próximos pasos](#estado-actual-y-próximos-pasos)
-- [Presentación en la Feria de Ingeniería de Sistemas UFPSO](#presentación-en-la-feria-de-ingeniería-de-sistemas-ufpso)
+- [EcoCan en la Feria de Ingeniería de Sistemas de la UFPSO](#ecocan-en-la-feria-de-ingeniería-de-sistemas-de-la-ufpso)
 - [Reconocimientos](#reconocimientos)
 - [Autoría y contexto](#autoría-y-contexto)
 
@@ -202,15 +217,15 @@ Estas son oportunidades de evolución, no funcionalidades ya implementadas:
 - Investigar cómo validar mejor las detecciones y confirmar la dispensación física.
 - Definir y documentar una licencia antes de invitar a la reutilización o distribución del código.
 
-## Presentación en la Feria de Ingeniería de Sistemas UFPSO
+## EcoCan en la Feria de Ingeniería de Sistemas de la UFPSO
 
-EcoCan también fue socializado durante la Feria de Ingeniería de Sistemas de la **Universidad Francisco de Paula Santander Ocaña (UFPSO)**. La fotografía documenta la explicación pública del proyecto y sus objetivos tecnológicos, ambientales y sociales.
+EcoCan fue presentado durante la **Feria de Ingeniería de Sistemas de la Universidad Francisco de Paula Santander Ocaña (UFPSO)**. En la actividad se socializó la propuesta de reciclaje, la alimentación canina, la automatización del prototipo y la integración entre electrónica y software.
 
-![Socialización de EcoCan en la Feria de Ingeniería de Sistemas de la UFPSO](docs/images/feria-ufpso-ecocan.webp)
+![Fotografía editada de la presentación de EcoCan en la Feria de Ingeniería de Sistemas de la UFPSO](docs/images/feria-ufpso-ecocan.webp)
 
-*Fotografía de la feria aportada por el equipo, corregida en orientación y ligeramente ajustada en contraste para documentación. Es una evidencia de presentación pública; no certifica por sí sola pruebas técnicas o dispensaciones exitosas.*
+*Fotografía editada para documentación: la imagen fue corregida en orientación y presentación visual. Se comparte como evidencia de la socialización del proyecto; no constituye una prueba del funcionamiento electrónico, mecánico o de dispensación.*
 
-Consulta también las [capturas del panel](docs/GALERIA.md), etiquetadas como **modo demostración**.
+Consulta también las [capturas del panel](docs/GALERIA.md), claramente identificadas como **modo demostración**.
 
 ## Reconocimientos
 

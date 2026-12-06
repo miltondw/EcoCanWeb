@@ -31,8 +31,10 @@ Controles para posiciones del servomotor, tiempos y parámetros de los depósito
 
 ## Socialización en la UFPSO
 
-![Presentación pública del proyecto EcoCan en la feria de ingeniería](images/feria-ufpso-ecocan.webp)
+![Fotografía editada de EcoCan durante la Feria de Ingeniería de Sistemas de la UFPSO](images/feria-ufpso-ecocan.webp)
 
-Registro fotográfico de la explicación del proyecto en la **Feria de Ingeniería de Sistemas de la UFPSO**. Imagen original aportada por el equipo, enderezada y con ajuste leve de contraste. No debe interpretarse como una prueba mecánica o electrónica del funcionamiento del prototipo.
+EcoCan fue presentado durante la **Feria de Ingeniería de Sistemas de la Universidad Francisco de Paula Santander Ocaña (UFPSO)**. En la actividad se socializó la propuesta de reciclaje, alimentación canina, automatización y la integración entre electrónica y software.
+
+La fotografía fue corregida en orientación y presentación visual para su uso como documentación. No es una prueba del funcionamiento electrónico ni constituye evidencia de premios, resultados o ensayos realizados durante la feria.
 
 [Volver al README principal](../README.md).
