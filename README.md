@@ -25,7 +25,7 @@ EcoCan es un prototipo académico de automatización que relaciona la detección
 
 > **Estado del proyecto:** aplicación local para interactuar con un ESP32 compatible. No se presenta como un servicio desplegado en producción. La interfaz web registra lecturas informadas por el dispositivo, pero no identifica ni verifica el material reciclable.
 
-**Galerías:** [Capturas del panel](docs/GALERIA.md) · [Construcción del prototipo](https://github.com/miltondw/EcoCan_Esp32/blob/docs/evidencias-ecocan-20261206/docs/EVIDENCIAS.md)
+**Galerías:** [Capturas del panel](docs/GALERIA.md) · [Construcción del prototipo](https://github.com/miltondw/EcoCan_Esp32/blob/main/docs/EVIDENCIAS.md)
 
 ## Contenido
 
