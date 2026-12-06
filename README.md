@@ -10,6 +10,8 @@ La propuesta combina electrónica embebida, sensores y una interfaz web para hac
 
 **[Repositorio web](https://github.com/miltondw/EcoCanWeb) · [Firmware ESP32](https://github.com/miltondw/EcoCan_Esp32)**
 
+**Evidencias visuales:** [Capturas del panel (modo demostración)](docs/GALERIA.md) · [Montaje del prototipo ESP32](https://github.com/miltondw/EcoCan_Esp32/blob/main/docs/EVIDENCIAS.md)
+
 ## Contenido
 
 - [Qué ofrece](#qué-ofrece)
@@ -20,6 +22,7 @@ La propuesta combina electrónica embebida, sensores y una interfaz web para hac
 - [Configuración local y conexión](#configuración-local-y-conexión)
 - [API de la aplicación](#api-de-la-aplicación)
 - [Estado actual y próximos pasos](#estado-actual-y-próximos-pasos)
+- [Presentación en la Feria de Ingeniería de Sistemas UFPSO](#presentación-en-la-feria-de-ingeniería-de-sistemas-ufpso)
 - [Reconocimientos](#reconocimientos)
 - [Autoría y contexto](#autoría-y-contexto)
 
@@ -186,7 +189,7 @@ La configuración se envía a la aplicación como JSON con valores numéricos y 
 - En modo real, la aplicación muestra los contadores actuales que entrega el ESP32. No hay persistencia web ni historial diario implementados; el gráfico de siete días solo presenta datos de demostración.
 - El acceso al panel es una contraseña compartida configurada localmente, no un sistema de cuentas o sesiones.
 - No se encontró una base de datos, Prisma, un archivo de licencia ni una suite de pruebas automatizadas en este repositorio.
-- No se encontraron capturas de pantalla en el repositorio; por ello, este README no incluye imágenes de la interfaz.
+- Se preparó una [galería de capturas del panel](docs/GALERIA.md) en **modo demostración**, con datos ficticios identificados; siguen pendientes capturas verificables del panel conectado al ESP32.
 
 ### Mejoras posibles
 
@@ -198,6 +201,16 @@ Estas son oportunidades de evolución, no funcionalidades ya implementadas:
 - Evaluar mecanismos de autenticación y transporte adecuados si el sistema se expone fuera de una red local.
 - Investigar cómo validar mejor las detecciones y confirmar la dispensación física.
 - Definir y documentar una licencia antes de invitar a la reutilización o distribución del código.
+
+## Presentación en la Feria de Ingeniería de Sistemas UFPSO
+
+EcoCan también fue socializado durante la Feria de Ingeniería de Sistemas de la **Universidad Francisco de Paula Santander Ocaña (UFPSO)**. La fotografía documenta la explicación pública del proyecto y sus objetivos tecnológicos, ambientales y sociales.
+
+![Socialización de EcoCan en la Feria de Ingeniería de Sistemas de la UFPSO](docs/images/feria-ufpso-ecocan.webp)
+
+*Fotografía de la feria aportada por el equipo, corregida en orientación y ligeramente ajustada en contraste para documentación. Es una evidencia de presentación pública; no certifica por sí sola pruebas técnicas o dispensaciones exitosas.*
+
+Consulta también las [capturas del panel](docs/GALERIA.md), etiquetadas como **modo demostración**.
 
 ## Reconocimientos
 
